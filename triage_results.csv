@@ -1,0 +1,6 @@
+line,label,severity,reason
+"﻿Keywords,Date and Time,Source,Event ID,Task Category",UNKNOWN,0,"{""label"": ""BENIGN"", ""severity"": 1, ""reason"": ""The entry contains only CSV column headers with no actual event data or security indicators.""}"
+"Audit Success,11/24/2026 2:16:11 PM,Microsoft-Windows-Security-Auditing,4798,User Account Management,""A user's local group membership was enumerated.",UNKNOWN,0,"{""label"": ""BENIGN"", ""severity"": 1, ""reason"": ""Event ID 4798 is a standard Windows audit action for group membership enumeration which is typically benign.""}"
+Subject:,UNKNOWN,0,"{""label"": ""BENIGN"", ""severity"": 1, ""reason"": ""The log entry contains no actionable content or indicators of compromise.""}"
+Security ID:		SYSTEM,UNKNOWN,0,"{""label"": ""BENIGN"", ""severity"": 1, ""reason"": ""This log fragment indicates a standard system account without evidence of malicious activity.""}"
+Account Name:		HUSKTOP$,UNKNOWN,0,"{""label"": ""BENIGN"", ""severity"": 1, ""reason"": ""The account name ending with a dollar sign denotes a standard Windows computer account, indicating normal system activity.""}"
